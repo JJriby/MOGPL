@@ -5,6 +5,7 @@ Description
 Ce projet met en œuvre diverses techniques et algorithmes d'optimisation pour résoudre des problèmes en utilisant Python et Gurobi. Il comprend des modules et des scripts organisés en trois parties principales, chacune ayant des fonctionnalités spécifiques.
 
 Structure
+
 Partie 1
 - Objectif : Implémentation d'algorithmes d'optimisation tels que Minmax Regret et Maxmin.
 - Fichiers Clés :
